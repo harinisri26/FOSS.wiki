@@ -1,2 +1,3 @@
 
-ggg
+Bus pass management system is a web application for students to get bus passes through online.This system was implementated to develop an application to perform functionalities like accessing the basic information of a student for authentication and provide bus pass to a particular student without placing them in a queue for a long time.
+This system is helpful for students to get bus pass from anywhere without worrying about renewal of bus pass.Before this application implementation the manual passes was used for doing the process of issuing the bus pass to the students.The manual process requires man power and more time. To avoid such difficulties we implemented this system
